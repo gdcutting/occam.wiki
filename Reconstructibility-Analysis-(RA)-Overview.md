@@ -1,5 +1,3 @@
-# Recontructibility Analysis (RA) Overview]
-
 This article is intended as a *brief* overview of Reconstructibility Analysis (RA), the analytical method implemented in OCCAM. For more detailed introductions, see the [Discrete Multivariate Modeling research page](https://www.pdx.edu/sysc/research-discrete-multivariate-modeling), in particular:
 * [An Overview Of Reconstructibility Analysis](]https://www.pdx.edu/sysc/sites/www.pdx.edu.sysc/files/overview.pdf)
 * [Wholes and Parts in General Systems Methodology](https://www.pdx.edu/sysc/sites/www.pdx.edu.sysc/files/wholesg.pdf)
